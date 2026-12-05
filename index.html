@@ -466,14 +466,14 @@ const TB={pre:'harp',phar:'harp',greco:'harp',coptic:'chant',islamic:'oud',ottom
 const sc=()=>{const v=SC[mode]||SC.phar;return v[0]>10?v:v.map(r=>D3*r)};
 function pluck(f,t0){const a=ac();if(!a||!bus)return;const tb=TB[mode]||'harp',o=a.createOscillator(),g=a.createGain(),lp=a.createBiquadFilter();lp.type='lowpass';
  if(tb==='oud'){o.type='sawtooth';lp.frequency.setValueAtTime(2400,t0);lp.frequency.exponentialRampToValueAtTime(500,t0+.6)}else if(tb==='chant'){o.type='sine';lp.frequency.value=1800}else{o.type='triangle';lp.frequency.value=3000}
- const dec=tb==='oud'?1.3:tb==='chant'?2.6:2.4,pk=tb==='oud'?.05:tb==='chant'?.05:.07,att=tb==='chant'?.35:.008;
+ const dec=tb==='oud'?1.3:tb==='chant'?2.6:2.4,pk=tb==='oud'?.13:tb==='chant'?.12:.16,att=tb==='chant'?.35:.008;
  o.frequency.setValueAtTime(f,t0);g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(pk,t0+att);g.gain.exponentialRampToValueAtTime(.0001,t0+dec);
  o.connect(lp).connect(g).connect(bus);o.start(t0);o.stop(t0+dec+.1)}
 function loop(){if(!run)return;const a=ac();if(a&&!document.hidden&&a.state==='running'){const v=sc();let st=last+[-2,-1,-1,0,1,1,2][Math.floor(Math.random()*7)];st=Math.max(0,Math.min(v.length-1,st));last=st;const t0=a.currentTime+.05;pluck(v[st],t0);if(Math.random()<.35)pluck(v[Math.max(0,st-1)],t0+.22);if(Math.random()<.12)pluck(v[0]/2,t0)}
  tmr=setTimeout(loop,(TB[mode]==='chant'?1800:900)+Math.random()*1700)}
-function start(){const a=ac();if(!a||run)return;run=true;const t0=a.currentTime;bus=a.createGain();bus.gain.setValueAtTime(0,t0);bus.gain.linearRampToValueAtTime(.55,t0+3);
+function start(){const a=ac();if(!a||run)return;run=true;const t0=a.currentTime;bus=a.createGain();bus.gain.setValueAtTime(0,t0);bus.gain.linearRampToValueAtTime(.9,t0+2);
  const dl=a.createDelay(1),fb=a.createGain(),wet=a.createGain();dl.delayTime.value=.43;fb.gain.value=.33;wet.gain.value=.5;bus.connect(a.destination);bus.connect(dl);dl.connect(fb).connect(dl);dl.connect(wet).connect(a.destination);
- dr=[[73.42,.022],[110,.014]].map(([f,gv])=>{const o=a.createOscillator(),g=a.createGain(),l=a.createOscillator(),lg=a.createGain();o.type='sine';o.frequency.value=f;g.gain.value=gv;l.frequency.value=.07;lg.gain.value=gv*.5;l.connect(lg).connect(g.gain);o.connect(g).connect(bus);o.start();l.start();return [o,l]});loop()}
+ dr=[[146.83,.03],[220,.02]].map(([f,gv])=>{const o=a.createOscillator(),g=a.createGain(),l=a.createOscillator(),lg=a.createGain();o.type='sine';o.frequency.value=f;g.gain.value=gv;l.frequency.value=.07;lg.gain.value=gv*.5;l.connect(lg).connect(g.gain);o.connect(g).connect(bus);o.start();l.start();return [o,l]});loop()}
 function stop(){if(!run)return;run=false;clearTimeout(tmr);const a=ac();if(a&&bus){const t0=a.currentTime,b=bus;b.gain.cancelScheduledValues(t0);b.gain.setValueAtTime(b.gain.value,t0);b.gain.linearRampToValueAtTime(0,t0+.8);const d=dr;setTimeout(()=>{d.forEach(([o,l])=>{try{o.stop();l.stop()}catch(_){}});try{b.disconnect()}catch(_){}},900)}bus=null;dr=[]}
 return{get on(){return on},get run(){return run},start(){if(on)start()},toggle(){if(on&&!run){start();return}on=!on;try{localStorage.setItem('eg-mus',on?'1':'0')}catch(_){}on?start():stop()},era(p){if(p&&SC[p])mode=p}}})();
 window.MUS=MUS;
