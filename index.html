@@ -251,7 +251,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <p class="storylink"><a href="#story" id="t-storyLink"></a></p>
    </div>
    <div class="stats" id="stats"></div>
-   <div class="btns"><button class="lang" id="musBtn" type="button" aria-pressed="true"></button><button class="lang" id="sndBtn" type="button" aria-pressed="true"></button><button class="lang" id="langBtn" type="button">English</button></div>
+   <div class="btns"><button class="lang" id="sndBtn" type="button" aria-pressed="true"></button><button class="lang" id="langBtn" type="button">English</button></div>
   </div>
   <div class="ribbon" aria-label="time band">
    <div class="ticks" id="ticks"></div>
@@ -478,7 +478,7 @@ function stop(){if(!run)return;run=false;clearTimeout(tmr);const a=ac();if(a&&bu
 return{get on(){return on},get run(){return run},start(){if(on)start()},toggle(){if(on&&!run){start();return}on=!on;try{localStorage.setItem('eg-mus',on?'1':'0')}catch(_){}on?start():stop()},era(p){if(p&&SC[p])mode=p}}})();
 window.MUS=MUS;
 function musUI(){const b=document.getElementById('musBtn');if(!b)return;const o=MUS.on;b.setAttribute('aria-pressed',o);b.innerHTML=`<svg aria-hidden="true"><use href="#i-${o?'mus':'mute'}"/></svg>${o?t().musOn:t().musOff}`}
-{const first=ev=>{if(ev.target&&ev.target.closest&&ev.target.closest('#musBtn'))return;MUS.start();['pointerdown','keydown','touchstart'].forEach(k=>document.removeEventListener(k,first,true))};['pointerdown','keydown','touchstart'].forEach(k=>document.addEventListener(k,first,true))}
+/* background music removed 2026-12-05 at owner request */
 const t=()=>T[L];
 const Yf=y=>y<0?`${-y} ${T[L].bce}`:String(y);
 const yr=e=>(e.conf==='approx'?t().approx+' ':'')+Yf(e.y);
@@ -632,6 +632,6 @@ head();river();qRender();
 if(location.hash&&byId[location.hash.slice(1)])setTimeout(()=>go(location.hash.slice(1)),200);
 }
 </script>
-<script data-goatcounter="https://kemetoria.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://kemetoria.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
