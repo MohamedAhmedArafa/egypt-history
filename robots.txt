@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mohamedahmedarafa.github.io/egypt-history/sitemap.xml
+Sitemap: https://kemetoria.com/sitemap.xml
