@@ -5,6 +5,7 @@
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
   </url>
   <url>
@@ -12,6 +13,15 @@
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
   </url>
 </urlset>
