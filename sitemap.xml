@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kemetoria.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://kemetoria.com/en/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
@@ -18,10 +18,58 @@
   </url>
   <url>
     <loc>https://kemetoria.com/es/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/mahatat/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/en/mahatat/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/es/mahatat/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/rowad/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/rowad/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/en/rowad/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/rowad/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/es/rowad/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/rowad/"/>
   </url>
 </urlset>
