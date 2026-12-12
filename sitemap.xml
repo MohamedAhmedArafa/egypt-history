@@ -2,924 +2,1240 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kemetoria.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/rowad/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/rowad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/rowad/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/rowad/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/rowad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/rowad/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/rowad/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/rowad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/rowad/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/rowad/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/rowad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/rowad/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/rowad/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/rowad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/rowad/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/rowad/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/rowad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/rowad/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/rowad/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/rowad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/rowad/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/rowad/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/rowad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/rowad/"/>
   </url>
   <url>
+    <loc>https://kemetoria.com/fr/rowad/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/rowad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/rowad/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/nesaa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/nesaa/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/en/nesaa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/nesaa/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/es/nesaa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/nesaa/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/de/nesaa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/nesaa/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/nesaa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/nesaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/nesaa/"/>
+  </url>
+  <url>
     <loc>https://kemetoria.com/asr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/predynastic-old-kingdom/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/predynastic-old-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/predynastic-old-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/predynastic-old-kingdom/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/predynastic-old-kingdom/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/predynastic-old-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/predynastic-old-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/predynastic-old-kingdom/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/middle-kingdom/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/middle-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/middle-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/middle-kingdom/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/middle-kingdom/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/middle-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/middle-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/middle-kingdom/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/new-kingdom/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/new-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/new-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/new-kingdom/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/new-kingdom/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/new-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/new-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/new-kingdom/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/late-period/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/late-period/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/late-period/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/late-period/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/late-period/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/late-period/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/late-period/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/late-period/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/ptolemaic/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/ptolemaic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/ptolemaic/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/ptolemaic/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/ptolemaic/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/ptolemaic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/ptolemaic/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/ptolemaic/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/roman-byzantine/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/roman-byzantine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/roman-byzantine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/roman-byzantine/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/roman-byzantine/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/roman-byzantine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/roman-byzantine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/roman-byzantine/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/governors/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/governors/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/governors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/governors/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/governors/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/governors/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/governors/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/governors/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/tulunids-ikhshidids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/tulunids-ikhshidids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/tulunids-ikhshidids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/tulunids-ikhshidids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/tulunids-ikhshidids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/tulunids-ikhshidids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/tulunids-ikhshidids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/tulunids-ikhshidids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/fatimids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/fatimids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/fatimids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/fatimids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/ayyubids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/ayyubids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/ayyubids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/ayyubids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/ayyubids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/ayyubids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/ayyubids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/ayyubids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/bahri-mamluks/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/bahri-mamluks/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/bahri-mamluks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/bahri-mamluks/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/bahri-mamluks/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/bahri-mamluks/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/bahri-mamluks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/bahri-mamluks/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/circassian-mamluks/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/circassian-mamluks/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/circassian-mamluks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/circassian-mamluks/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/circassian-mamluks/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/circassian-mamluks/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/circassian-mamluks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/circassian-mamluks/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/ottoman/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/ottoman/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/ottoman/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/ottoman/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/ottoman/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/ottoman/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/ottoman/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/ottoman/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/french-campaign-muhammad-ali/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/french-campaign-muhammad-ali/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/french-campaign-muhammad-ali/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/french-campaign-muhammad-ali/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/french-campaign-muhammad-ali/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/french-campaign-muhammad-ali/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/french-campaign-muhammad-ali/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/french-campaign-muhammad-ali/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/british-occupation-kingdom/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/british-occupation-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/british-occupation-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/british-occupation-kingdom/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/british-occupation-kingdom/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/british-occupation-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/british-occupation-kingdom/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/british-occupation-kingdom/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/asr/republic/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/republic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/republic/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/republic/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/asr/republic/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/asr/republic/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/asr/republic/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/asr/republic/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/unification/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/unification/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/unification/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/unification/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/unification/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/unification/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/unification/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/unification/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/unification/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/unification/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/unification/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/unification/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/science/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/science/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/science/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/science/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/science/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/science/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/science/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/science/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/science/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/science/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/science/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/science/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/pyramids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/pyramids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/pyramids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/pyramids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/pyramids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/pyramids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/pyramids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/pyramids/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/pyramids/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/pyramids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/pyramids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/women/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/women/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/women/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/women/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/women/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/women/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/women/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/women/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/women/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/women/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/women/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/women/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/akhenaten/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/akhenaten/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/akhenaten/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/akhenaten/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/akhenaten/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/akhenaten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/akhenaten/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/akhenaten/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/tutankhamun/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/tutankhamun/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/tutankhamun/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/tutankhamun/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/tutankhamun/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/tutankhamun/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/tutankhamun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/tutankhamun/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/ramesses/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ramesses/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/ramesses/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ramesses/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/ramesses/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ramesses/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/ramesses/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ramesses/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/ramesses/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ramesses/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ramesses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ramesses/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/cleopatra/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/cleopatra/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/cleopatra/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/cleopatra/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/cleopatra/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/cleopatra/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/cleopatra/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/cleopatra/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/conquest/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/conquest/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/conquest/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/conquest/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/conquest/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/conquest/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/conquest/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/conquest/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/conquest/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/conquest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/conquest/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/conquest/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/fatimids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/fatimids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/fatimids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/fatimids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/fatimids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/fatimids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/fatimids/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/fatimids/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/fatimids/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/fatimids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/fatimids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/fatimids/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/hattin/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/hattin/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/hattin/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/hattin/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/hattin/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/hattin/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/hattin/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/hattin/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/hattin/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/hattin/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/hattin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/hattin/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/ain-jalut/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/ain-jalut/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/ain-jalut/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/ain-jalut/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/ain-jalut/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/ain-jalut/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/ain-jalut/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/ain-jalut/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/resistance/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/resistance/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/resistance/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/resistance/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/resistance/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/resistance/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/resistance/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/resistance/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/resistance/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/resistance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/resistance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/resistance/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/independence/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/independence/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/independence/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/independence/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/independence/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/independence/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/independence/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/independence/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/independence/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/independence/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/independence/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/independence/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/arab-role/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/arab-role/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/arab-role/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/arab-role/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/arab-role/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/arab-role/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/arab-role/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/arab-role/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/arab-role/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/arab-role/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/arab-role/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/arab-role/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/mahatat/october/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/october/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/en/mahatat/october/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/october/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/es/mahatat/october/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/october/"/>
   </url>
   <url>
     <loc>https://kemetoria.com/de/mahatat/october/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/october/"/>
+  </url>
+  <url>
+    <loc>https://kemetoria.com/fr/mahatat/october/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetoria.com/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetoria.com/en/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kemetoria.com/es/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kemetoria.com/de/mahatat/october/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kemetoria.com/fr/mahatat/october/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetoria.com/en/mahatat/october/"/>
   </url>
 </urlset>
