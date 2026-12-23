@@ -1,0 +1,31 @@
+{
+ "id": "/",
+ "name": "كيميتوريا: تاريخ مصر",
+ "short_name": "كيميتوريا",
+ "description": "تاريخ مصر من فجر الحضارة إلى اليوم، كل حدث بسنته ومصدره.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0b161b",
+ "theme_color": "#0b161b",
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
